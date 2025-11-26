@@ -1,16 +1,11 @@
 # 🌍 Dharshan's Learning Space 🚀  
-**☁️ AWS | 🔧 DevOps**  
-
-💡 *Cloud enthusiasts with hands-on AWS & DevOps classes!*  
-
-🌐 **Explore more AWS & DevOps Documentaion:** ([Medium](https://medium.com/@dharshan122001))  
-
+  
 ---
 
-## 👨‍🎓 About Me  
+## 👨‍🎓 About Me 
+💡 *Cloud enthusiast actively strengthening AWS and DevOps skills, with a strong ability to learn fast and implement concepts quickly through hands-on practice.* 
 - 🎓 **B.Tech - Engineering | Cloud & DevOps Enthusiast**  
-- 📺 **YouTube :** [![YouTube](https://img.shields.io/badge/-Learn%20With%20CloudNloud-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/YYE4u2jAr_k?si=wjYF40vZJWguDGzH))  
-- 🚀 **Medium: ([Medium](https://medium.com/@dharshan122001))**  
+- 🚀 **Medium: [![Learn With Me](https://img.shields.io/badge/Learn%20With%20Me-black?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@dharshan122001)**  
 
 ---
 
@@ -23,10 +18,10 @@
 ## 🔗 Connect With Me  
 
 📧 **Email:** [![Email](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:dharshan122001@gmail.com)  
-👔 **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dharshank /)  
+👔 **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dharshank/)  
 📺 **YouTube:** [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=flat-square&logo=youtube)](https://www.youtube.com/@CloudnLoud)  
 
 ---
 
-🎉 *Thank you for visiting my GitHub! Don't forget to ⭐ my repositories!* 🚀  
+🎉 *Thank you for visiting my GitHub!  
   
